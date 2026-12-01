@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Sombras textos CSS</title>
+        <style>
+			@font-face {
+				font-family: fira;
+				src: url("FiraSans-Regular.ttf");
+			}
+
+			p { 
+				font-size: 2em; 
+				margin: 1em; 
+				padding: 0 5px; 
+				}
+			h1{
+				font-family: fira;
+				font-size: 36px;
+				margin-left: 2em;
+				margin-bottom: 1em; 
+				color: blue;
+			}
+
+			p:nth-of-type(1) {
+				color: green;
+				text-shadow: 3px 3px 2px gray;
+			}
+
+			p:nth-of-type(2) {
+				color: black;
+				text-shadow: 0 0 7px red;
+			}
+
+			p:nth-of-type(3) {
+				color: black;
+				text-shadow: 
+				0 -5px 5px red,
+				0 5px 5px blue;
+			}
+
+			p:nth-of-type(4) {
+				color: white;
+				text-shadow:
+				-1px -1px 0 black,
+				1px 1px 0 black,
+				-1px 1px 0 black,
+				1px 1px 0 black;
+			}
+
+			p:nth-of-type(5) {
+				color: black;
+				text-shadow: 3px 3px 3px gray;
+			}
+
+			p:nth-of-type(6) {
+				color: white;
+				text-shadow: 
+				-1px -1px 0 gray,
+				1px -1px 0 gray,
+				-1px 1px 0 gray,
+				1px 1px 0 gray,
+				3px 3px 3px gray;
+			}
+        </style>
+    </head>
+    <body>
+		<main>
+			<h1>Diferentes tipos de sombras</h1>
+			
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>		
+		</main>
+    </body>
+</html>
